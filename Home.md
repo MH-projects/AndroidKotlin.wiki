@@ -18,7 +18,7 @@
 # GIT
 ## Commit convention
 [ID][Type] - Description
-[Type] - Description
+
 Example: [JAP-11][Feature] - ActManuelCalculator
 
 Type:
