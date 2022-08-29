@@ -22,8 +22,11 @@
 Example: [JAP-11][Feature] - ActManuelCalculator
 
 Type:
+
 Feature
+
 Improvement
+
 Bugfix
 
 *Notas:
